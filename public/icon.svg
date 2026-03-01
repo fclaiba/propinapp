@@ -1,0 +1,16 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo verde redondeado, igual que bg-primary de la app (#0d9668) -->
+  <rect width="180" height="180" rx="40" fill="#0d9668"/>
+  <!-- Símbolo de peso: M12 2v20 M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6 -->
+  <!-- Escalado y centrado en 180x180. Original viewBox 24x24 → scale 6x (~144px), offset 18px -->
+  <g transform="translate(18, 18) scale(6)">
+    <path
+      d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+      stroke="white"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none"
+    />
+  </g>
+</svg>
